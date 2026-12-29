@@ -11,7 +11,8 @@ import { apply } from "ol-mapbox-style";
 
 const box = document.getElementById("contact-map");
 const office = [139.382217, 35.620386];
-const english = ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name:latin"], ""];
+const center = [139.3812, 35.6176]; // between the office and Minami-Osawa Station
+const english = ["coalesce", ["get", "name:en"], ""];
 
 // if the map data cannot be loaded, show Google Maps instead
 const useGoogleMaps = (error) => {
@@ -29,10 +30,15 @@ const start = async () => {
   const style = await response.json();
 
   // keep English names only, and leave out 3D buildings
+  // ("name_en" is not used: it falls back to the Japanese name)
   style.layers = style.layers.filter((layer) => layer.type !== "fill-extrusion");
   for (const layer of style.layers)
     if (layer.type === "symbol" && JSON.stringify(layer.layout?.["text-field"] ?? "").includes("name"))
+{
       layer.layout["text-field"] = english;
+      // places without an English name: hide their icons too
+      if (layer.id.startsWith("poi")) layer.filter = ["all", ["has", "name:en"], ...(layer.filter ? [layer.filter] : [])];
+    }
 
   const tiles = new LayerGroup();
   await apply(tiles, style);
@@ -51,7 +57,7 @@ const start = async () => {
     controls: defaultControls({ rotate: false, attributionOptions: { collapsible: false } }),
     interactions: defaultInteractions({ onFocusOnly: true, altShiftDragRotate: false, pinchRotate: false }),
     overlays: [new Overlay({ element: pin, position: fromLonLat(office), positioning: "bottom-center", stopEvent: false })],
-    view: new View({ center: fromLonLat(office), zoom: 16.2, minZoom: 5, maxZoom: 19 }),
+    view: new View({ center: fromLonLat(center), zoom: 15.2, minZoom: 5, maxZoom: 19 }),
   });
 };
 
