@@ -49,29 +49,5 @@ We welcome inquiries from prospective students, collaborators, and industry part
 </div>
 </div>
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.23.1/dist/maplibre-gl.css">
-<script type="module">
-  // OpenStreetMap map with English labels only (Google Maps always adds Japanese ones in Japan)
-  import * as maplibregl from "https://cdn.jsdelivr.net/npm/maplibre-gl@6.23.1/dist/maplibre-gl.mjs";
-  const office = [139.382217, 35.620386];
-  const map = new maplibregl.Map({
-    container: "contact-map",
-    style: "https://tiles.openfreemap.org/styles/liberty",
-    center: office,
-    zoom: 15.3,
-    cooperativeGestures: true,
-    pitchWithRotate: false,
-    dragRotate: false,
-  });
-  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
-  map.on("style.load", () => {
-    for (const layer of map.getStyle().layers) {
-      const text = layer.type === "symbol" && layer.layout && layer.layout["text-field"];
-      if (text && JSON.stringify(text).includes("name"))
-        map.setLayoutProperty(layer.id, "text-field", ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name:latin"], ""]);
-    }
-  });
-  const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 38, maxWidth: "260px" })
-    .setHTML("<strong>Building 9</strong><br>Tokyo Metropolitan University");
-  new maplibregl.Marker({ color: "#d93025" }).setLngLat(office).setPopup(popup).addTo(map).togglePopup();
-</script>
+<link rel="stylesheet" href="{{ 'assets/maplibre/maplibre-gl.css' | relative_url }}">
+<script type="module" src="{{ 'assets/maplibre/office-map.mjs' | relative_url }}"></script>
