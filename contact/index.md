@@ -49,5 +49,5 @@ We welcome inquiries from prospective students, collaborators, and industry part
 </div>
 </div>
 
-<link rel="stylesheet" href="{{ 'assets/maplibre/maplibre-gl.css' | relative_url }}">
-<script type="module" src="{{ 'assets/maplibre/office-map.mjs' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ 'assets/map/ol.css' | relative_url }}">
+<script defer src="{{ 'assets/map/office-map.min.js' | relative_url }}"></script>

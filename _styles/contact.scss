@@ -69,14 +69,29 @@
   background: var(--light-gray);
 }
 
-// label on the English map
-.contact-map .maplibregl-popup-content {
-  padding: 8px 12px;
+// pin and label on the English map
+.map-pin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+}
+
+.map-pin-label {
+  padding: 6px 12px;
+  border-radius: var(--rounded);
+  background: #ffffff;
+  box-shadow: 0 1px 5px #00000050;
   color: #000000;
-  font-family: var(--body);
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   line-height: 1.4;
   text-align: center;
+  white-space: nowrap;
+}
+
+.map-pin svg {
+  display: block;
 }
 
 .contact-links {
