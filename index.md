@@ -84,6 +84,7 @@ Previously, he was an Assistant Professor at Tokyo University of Agriculture and
 a postdoctoral researcher at the National Institute of Informatics (NII, 2021–2023),
 and a visiting researcher at Concordia University, Canada (2019).
 He received his Ph.D. from TUAT in 2021.
+He is a Guest Editor of *Humanities and Social Sciences Communications* (Springer Nature).
 
 {%
   include button.html
