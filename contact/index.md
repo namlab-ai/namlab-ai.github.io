@@ -31,7 +31,7 @@ We welcome inquiries from prospective students, collaborators, and industry part
 <div class="contact-block" id="access">
   <h2>Office &amp; directions</h2>
   <p><strong>Building 9, Room 432</strong>, Minami-Osawa Campus</p>
-  <iframe class="contact-map" src="https://maps.google.com/maps?q=東京都立大学+南大沢キャンパス+9号館&amp;z=16&amp;hl=en&amp;output=embed" title="NamLab location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  <div class="contact-map" id="contact-map" role="region" aria-label="Map showing Building 9, Minami-Osawa Campus, Tokyo Metropolitan University"></div>
   <p>10-minute walk from Minami-Osawa Station (Keio Sagamihara Line)</p>
   <p>Please contact us by email at least one day in advance before visiting.</p>
   <p><a href="https://www.google.com/maps/search/?api=1&amp;query=東京都立大学+南大沢キャンパス+9号館">Open in Google Maps</a></p>
@@ -48,3 +48,6 @@ We welcome inquiries from prospective students, collaborators, and industry part
   </ul>
 </div>
 </div>
+
+<link rel="stylesheet" href="{{ 'assets/map/ol.css' | relative_url }}">
+<script defer src="{{ 'assets/map/office-map.min.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
