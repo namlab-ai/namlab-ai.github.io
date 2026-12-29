@@ -50,4 +50,4 @@ We welcome inquiries from prospective students, collaborators, and industry part
 </div>
 
 <link rel="stylesheet" href="{{ 'assets/map/ol.css' | relative_url }}">
-<script defer src="{{ 'assets/map/office-map.min.js' | relative_url }}"></script>
+<script defer src="{{ 'assets/map/office-map.min.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
