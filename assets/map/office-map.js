@@ -11,7 +11,8 @@ import { apply } from "ol-mapbox-style";
 
 const box = document.getElementById("contact-map");
 const office = [139.382217, 35.620386];
-const center = [139.3812, 35.6176]; // between the office and Minami-Osawa Station
+const station = [139.38, 35.6142]; // Minami-Osawa Station
+const center = [139.3812, 35.6179]; // between the two
 const english = ["coalesce", ["get", "name:en"], ""];
 
 // if the map data cannot be loaded, show Google Maps instead
@@ -33,8 +34,7 @@ const start = async () => {
   // ("name_en" is not used: it falls back to the Japanese name)
   style.layers = style.layers.filter((layer) => layer.type !== "fill-extrusion");
   for (const layer of style.layers)
-    if (layer.type === "symbol" && JSON.stringify(layer.layout?.["text-field"] ?? "").includes("name"))
-{
+    if (layer.type === "symbol" && JSON.stringify(layer.layout?.["text-field"] ?? "").includes("name")) {
       layer.layout["text-field"] = english;
       // places without an English name: hide their icons too
       if (layer.id.startsWith("poi")) layer.filter = ["all", ["has", "name:en"], ...(layer.filter ? [layer.filter] : [])];
@@ -51,12 +51,19 @@ const start = async () => {
     '<div class="map-pin-label"><strong>Building 9</strong><br>Tokyo Metropolitan University</div>' +
     '<svg viewBox="0 0 26 36" width="28" height="39" aria-hidden="true"><path d="M13 0a13 13 0 0 0-13 13c0 9 13 23 13 23s13-14 13-23A13 13 0 0 0 13 0z" fill="#d93025"/><circle cx="13" cy="13" r="5" fill="#fff"/></svg>';
 
+  const stop = document.createElement("div");
+  stop.className = "map-station";
+  stop.textContent = "Minami-Osawa Station";
+
   new Map({
     target: box,
     layers: [tiles],
     controls: defaultControls({ rotate: false, attributionOptions: { collapsible: false } }),
     interactions: defaultInteractions({ onFocusOnly: true, altShiftDragRotate: false, pinchRotate: false }),
-    overlays: [new Overlay({ element: pin, position: fromLonLat(office), positioning: "bottom-center", stopEvent: false })],
+    overlays: [
+      new Overlay({ element: pin, position: fromLonLat(office), positioning: "bottom-center", stopEvent: false }),
+      new Overlay({ element: stop, position: fromLonLat(station), positioning: "center-center", stopEvent: false }),
+    ],
     view: new View({ center: fromLonLat(center), zoom: 15.2, minZoom: 5, maxZoom: 19 }),
   });
 };
