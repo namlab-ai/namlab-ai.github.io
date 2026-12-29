@@ -31,7 +31,7 @@ We welcome inquiries from prospective students, collaborators, and industry part
 <div class="contact-block" id="access">
   <h2>Office &amp; directions</h2>
   <p><strong>Building 9, Room 432</strong>, Minami-Osawa Campus</p>
-  <iframe class="contact-map" src="https://maps.google.com/maps?q=東京都立大学+南大沢キャンパス+9号館&amp;z=16&amp;hl=en&amp;output=embed" title="NamLab location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  <div class="contact-map" id="contact-map" role="region" aria-label="Map showing Building 9, Minami-Osawa Campus, Tokyo Metropolitan University"></div>
   <p>10-minute walk from Minami-Osawa Station (Keio Sagamihara Line)</p>
   <p>Please contact us by email at least one day in advance before visiting.</p>
   <p><a href="https://www.google.com/maps/search/?api=1&amp;query=東京都立大学+南大沢キャンパス+9号館">Open in Google Maps</a></p>
@@ -48,3 +48,30 @@ We welcome inquiries from prospective students, collaborators, and industry part
   </ul>
 </div>
 </div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@6.23.1/dist/maplibre-gl.css">
+<script type="module">
+  // OpenStreetMap map with English labels only (Google Maps always adds Japanese ones in Japan)
+  import * as maplibregl from "https://cdn.jsdelivr.net/npm/maplibre-gl@6.23.1/dist/maplibre-gl.mjs";
+  const office = [139.382217, 35.620386];
+  const map = new maplibregl.Map({
+    container: "contact-map",
+    style: "https://tiles.openfreemap.org/styles/liberty",
+    center: office,
+    zoom: 15.3,
+    cooperativeGestures: true,
+    pitchWithRotate: false,
+    dragRotate: false,
+  });
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+  map.on("style.load", () => {
+    for (const layer of map.getStyle().layers) {
+      const text = layer.type === "symbol" && layer.layout && layer.layout["text-field"];
+      if (text && JSON.stringify(text).includes("name"))
+        map.setLayoutProperty(layer.id, "text-field", ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name:latin"], ""]);
+    }
+  });
+  const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 38, maxWidth: "260px" })
+    .setHTML("<strong>Building 9</strong><br>Tokyo Metropolitan University");
+  new maplibregl.Marker({ color: "#d93025" }).setLngLat(office).setPopup(popup).addTo(map).togglePopup();
+</script>

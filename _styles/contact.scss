@@ -69,6 +69,16 @@
   background: var(--light-gray);
 }
 
+// label on the English map
+.contact-map .maplibregl-popup-content {
+  padding: 8px 12px;
+  color: #000000;
+  font-family: var(--body);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
