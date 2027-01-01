@@ -115,6 +115,7 @@ so that teachers can spend more time on teaching.
   ROIS NII Open Collaborative Research 2023, National Institute of Informatics, Jul. 2023 – Mar. 2024 (PI)
 - **An End-to-End Local Attention Based Model for Table Recognition**  
   Overseas Travel Grant, The Telecommunications Advancement Foundation, Aug. 2023 – Oct. 2023
+{: .funding}
 
 {% include section.html %}
 

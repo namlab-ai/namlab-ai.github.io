@@ -117,6 +117,7 @@ He is a Guest Editor of *Humanities and Social Sciences Communications* (Springe
   ROIS NII Open Collaborative Research 2023, Jul. 2023 – Mar. 2024 (PI)
 - **An End-to-End Local Attention Based Model for Table Recognition**  
   Overseas Travel Grant, The Telecommunications Advancement Foundation, Aug. 2023 – Oct. 2023
+{: .funding}
 
 ## Join Us
 
