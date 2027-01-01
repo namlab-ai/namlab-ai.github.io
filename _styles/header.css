@@ -218,5 +218,11 @@ header[data-big] nav {
     gap: 10px;
   }
 }
+header[data-big] {
+  padding-bottom: 60px;
+}
+header[data-big] nav {
+  margin-top: 40px;
+}
 
 /*# sourceMappingURL=header.css.map */
