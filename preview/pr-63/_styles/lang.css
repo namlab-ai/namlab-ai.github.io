@@ -164,6 +164,11 @@ html:lang(ja) h3 {
   line-height: 1.4;
   word-break: auto-phrase;
 }
+@media (max-width: 600px) {
+  html:lang(ja) h1 {
+    font-size: 1.65rem;
+  }
+}
 html:lang(ja) .figure-caption {
   font-style: normal;
 }
