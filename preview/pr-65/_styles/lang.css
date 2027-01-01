@@ -1,0 +1,176 @@
+.lang-switch {
+  display: flex;
+  order: 2;
+  border: solid 1px currentColor;
+  border-radius: 999px;
+  color: var(--text);
+  font-family: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 15px;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.lang-switch a {
+  padding: 7px 11px;
+  transition: background var(--transition), color var(--transition);
+}
+
+.lang-switch a[aria-current] {
+  background: var(--text);
+  color: var(--background);
+}
+
+.lang-switch a:not([aria-current]):hover {
+  background: var(--overlay);
+}
+
+header nav {
+  order: 1;
+}
+
+header[data-big] .lang-switch {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+header:not([data-big]) .logo {
+  flex-shrink: 0;
+}
+header:not([data-big]) .lab-tagline {
+  white-space: nowrap;
+}
+@media (max-width: 1100px) {
+  header:not([data-big]) nav {
+    font-size: 17px;
+    gap: 6px;
+  }
+}
+@media (max-width: 940px) {
+  header:not([data-big]) .lang-switch {
+    order: 0;
+  }
+  header:not([data-big]) nav {
+    font-size: 19px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  header:not([data-big]) {
+    gap: 12px;
+  }
+  .lang-switch {
+    font-size: 13px;
+  }
+  .lang-switch a {
+    padding: 6px 8px;
+  }
+}
+.portrait-subname {
+  color: var(--gray);
+  font-size: 0.9em;
+}
+
+html[lang] {
+  --heading: "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --body: "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --bold: 700;
+  --spacing: 1.55;
+  --compact: 1.55;
+  --link: var(--primary);
+}
+@media (max-width: 600px) {
+  html[lang] {
+    font-size: 16px;
+  }
+}
+
+html[lang][data-dark=false] {
+  --text: #24292f;
+  --link: #1967d2;
+}
+
+:where(html[lang]) h1,
+:where(html[lang]) h2,
+:where(html[lang]) h3,
+:where(html[lang]) h4,
+:where(html[lang]) h5,
+:where(html[lang]) h6 {
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+:where(html[lang]) h1 {
+  font-size: 2rem;
+  text-transform: none;
+}
+:where(html[lang]) h2 {
+  font-size: 1.5rem;
+}
+:where(html[lang]) h3 {
+  font-size: 1.25rem;
+}
+:where(html[lang]) h4 {
+  font-size: 1.125rem;
+}
+:where(html[lang]) h5,
+:where(html[lang]) h6 {
+  font-size: 1rem;
+}
+:where(html[lang]) main a {
+  color: var(--link);
+}
+
+main .button[data-style=bare]:not(:hover) {
+  color: var(--link);
+}
+
+html[lang] header nav {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+html[lang] header[data-big] nav {
+  font-size: 20px;
+}
+
+:where(html:lang(en)) h1 {
+  letter-spacing: -0.01em;
+}
+@media (max-width: 600px) {
+  :where(html:lang(en)) main p,
+  :where(html:lang(en)) main li {
+    text-align: left;
+  }
+}
+
+html:lang(ja) {
+  --title: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --heading: "Roboto", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --body: "Roboto", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --spacing: 1.8;
+  --compact: 1.65;
+}
+html:lang(ja) body {
+  line-break: strict;
+}
+html:lang(ja) h1,
+html:lang(ja) h2,
+html:lang(ja) h3 {
+  line-height: 1.4;
+  word-break: auto-phrase;
+}
+@media (max-width: 600px) {
+  html:lang(ja) h1 {
+    font-size: 1.65rem;
+  }
+}
+html:lang(ja) .figure-caption {
+  font-style: normal;
+}
+
+/*# sourceMappingURL=lang.css.map */
