@@ -13,6 +13,9 @@
 <h2 id="awards">{% if ja %}受賞{% else %}Awards and Honors{% endif %}</h2>
 {% include profile-rows.html items=profile.awards %}
 
+<h2 id="patents">{% if ja %}特許出願{% else %}Patent Applications{% endif %}</h2>
+{% include profile-rows.html items=profile.patents %}
+
 <h2 id="teaching">{% if ja %}担当科目{% else %}Teaching{% endif %}</h2>
 {% include profile-lists.html groups=profile.teaching %}
 

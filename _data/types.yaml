@@ -65,6 +65,11 @@ home-page:
   text: Personal Page
   tooltip: Personal page
 
+cv:
+  icon: fa-solid fa-file-lines
+  text: CV
+  tooltip: Curriculum vitae (PDF)
+
 email:
   icon: fa-solid fa-envelope
   text: Email
