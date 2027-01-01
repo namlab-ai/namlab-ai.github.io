@@ -1,27 +1,33 @@
 ---
 ---
 
-// details on the PI's member page: a key column (date, venue, role) and a
+// details on the PI's member page: a key column (date or role) and a
 // content column, with a thin rule between rows
 
+.profile-page {
+  display: grid;
+  grid-template-columns: 215px minmax(0, 1fr);
+  column-gap: 40px;
+  align-items: start;
+}
+
+.profile-side {
+  text-align: center;
+}
+
+.profile-main > p:first-child {
+  margin-top: 15px;
+}
+
 .profile {
-  clear: both;
-  padding-top: 1px;
   text-align: left;
 
   h2 {
-    margin: 60px 0 0;
-  }
-
-  h3 {
-    margin: 40px 0 0;
-    padding-bottom: 5px;
-    border-bottom: solid 1px var(--light-gray);
-    font-size: var(--large);
+    margin: 50px 0 0;
   }
 
   p.profile-more {
-    margin: 15px 0 0;
+    margin: 30px 0 0;
     text-align: left;
   }
 }
@@ -42,10 +48,6 @@
   strong {
     color: var(--text);
   }
-}
-
-.profile-note {
-  display: block;
 }
 
 .profile-title {
@@ -82,7 +84,11 @@
   font-variant-numeric: tabular-nums;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 800px) {
+  .profile-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .profile-row {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 2px;
@@ -94,10 +100,5 @@
 
   .profile-when {
     display: block;
-  }
-
-  .profile-note {
-    display: inline;
-    margin-left: 0.6em;
   }
 }

@@ -16,12 +16,18 @@ layout: default
 
 {% endcapture %}
 
-{% include float.html content=floatcontent %}
-
-{{ content }}
-
 {% if page.role == "pi" %}
-  {% include profile.html %}
+  <div class="profile-page">
+    <div class="profile-side">{{ floatcontent }}</div>
+    <div class="profile-main">
+      {{ content }}
+      {% include profile.html %}
+    </div>
+  </div>
+{% else %}
+  {% include float.html content=floatcontent %}
+
+  {{ content }}
 {% endif %}
 
 {% capture search -%}
