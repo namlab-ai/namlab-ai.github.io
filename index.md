@@ -138,6 +138,12 @@ We welcome motivated students and researchers who are interested in AI, data sci
 and their applications to tourism, education, and document analysis.
 If you are considering joining NamLab, please contact us by email in advance.
 
+**If you wish to join NamLab as a graduate student:**
+
+- Please be sure to contact us by email before you apply.
+- Please send a short research plan by email, on a topic such as AI for tourism, document AI, or AI for education.
+{: .checklist}
+
 {%
   include button.html
   link="contact"

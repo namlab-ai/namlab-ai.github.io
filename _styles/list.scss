@@ -33,3 +33,25 @@ li {
   color: var(--text);
   font-weight: var(--semi-bold);
 }
+
+// list with check marks: steps for applicants on the home page
+.checklist {
+  padding-left: 0;
+  list-style: none;
+
+  li {
+    position: relative;
+    margin: 8px 0;
+    padding-left: 32px;
+    text-align: left;
+  }
+
+  li::before {
+    content: "\f14a";
+    position: absolute;
+    left: 2px;
+    color: var(--primary);
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+  }
+}
