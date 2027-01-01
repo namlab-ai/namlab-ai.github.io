@@ -140,8 +140,9 @@ If you are considering joining NamLab, please contact us by email in advance.
 
 **If you wish to join NamLab as a graduate student:**
 
-- Please be sure to contact us by email before you apply.
+- Please be sure to contact us by email before you apply. We can also meet by video call.
 - Please send a short research plan by email, on a topic such as AI for tourism, document AI, or AI for education.
+- We do not accept research students (*kenkyusei*) before they have passed the graduate school entrance examination (department policy).
 {: .checklist}
 
 {%
