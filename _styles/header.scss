@@ -253,3 +253,12 @@ header[data-big] nav {
     gap: 10px;
   }
 }
+
+// home page: menu halfway between the tagline and the bottom of the photo
+header[data-big] {
+  padding-bottom: 60px;
+
+  nav {
+    margin-top: 40px;
+  }
+}
