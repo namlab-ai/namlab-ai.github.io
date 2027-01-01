@@ -26,6 +26,7 @@ li {
 // funding lists (home and research pages): medium title, quieter second line
 .funding li {
   color: var(--dark-gray);
+  text-align: left;
 }
 
 .funding strong {
