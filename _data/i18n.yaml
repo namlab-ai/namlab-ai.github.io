@@ -53,6 +53,9 @@ ja:
     home-page:
       text: 個人ページ
       tooltip: 個人ページ
+    cv:
+      text: CV
+      tooltip: CV（英語・PDF）
     email:
       text: メール
       tooltip: メール

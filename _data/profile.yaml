@@ -98,6 +98,21 @@ awards:
     title: "The IAPR Best Paper Award"
     detail: "The 4th International Workshop on Historical Document Imaging and Processing (HIP2017)"
 
+# published applications, not granted patents
+patents:
+  - date: "Mar. 2026"
+    ja_date: "2026年3月"
+    title: "Scoring System and Scoring Method"
+    ja_title: "採点システム及び採点方法"
+    detail: "Japanese Patent Application Publication No. [2026-036553](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202603003157338915), filed in Aug. 2024"
+    ja_detail: "[特開2026-036553](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202603003157338915)（2024年8月出願）"
+  - date: "Sep. 2025"
+    ja_date: "2025年9月"
+    title: "Automatic Scoring Device, Program, and System"
+    ja_title: "自動採点装置、プログラム、及びシステム"
+    detail: "Japanese Patent Application Publication No. [2025-132677](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202503000957773990), filed in Feb. 2024"
+    ja_detail: "[特開2025-132677](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202503000957773990)（2024年2月出願）"
+
 teaching:
   - place: "Tokyo Metropolitan University"
     ja_place: "東京都立大学"
