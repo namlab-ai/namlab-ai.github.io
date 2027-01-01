@@ -73,7 +73,7 @@
 {% endcapture %}
 
 {% capture col2 %}
-**リー トゥアン ナム（LY Tuan Nam）**。東京都立大学 准教授。コンコルディア大学（カナダ）客員研究員（2019年）を経て、2021年に東京農工大学にて博士（工学）を取得。その後、国立情報学研究所（NII）特任研究員（2021〜2023年）、東京農工大学 特任助教（2023〜2026年）を務め、2026年4月より現職。学術誌 *Humanities and Social Sciences Communications*（Springer Nature）のゲストエディター、および国際会議 International Conference on Artificial Intelligence in Education（AIED、CORE Rank A）のプログラム委員（2027年〜現在）を務める。
+**リー トゥアン ナム（LY Tuan Nam）**。東京都立大学 准教授。コンコルディア大学（カナダ）客員研究員（2019年）を経て、2021年に東京農工大学にて博士（工学）を取得。その後、国立情報学研究所（NII）特任研究員（2021〜2023年）、東京農工大学 特任助教（2023〜2026年）を務め、2026年4月より現職。学術誌 *Humanities and Social Sciences Communications*（Springer Nature）のゲストエディター、およびNeurIPS、CVPR、ECCV（CORE Rank A\*）、ICDAR、AIED（CORE Rank A）などの国際会議のプログラム委員を務める。
 
 {%
   include button.html
