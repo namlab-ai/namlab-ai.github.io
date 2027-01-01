@@ -121,6 +121,19 @@ He is a Guest Editor of *Humanities and Social Sciences Communications* (Springe
 
 ## Join Us
 
+<div class="message" markdown="1">
+
+### Message to Students
+
+AI is advancing quickly, but it is still people who decide which problems are worth solving.
+In our lab, you will work with real data from tourism, education, and documents, starting from finding the problem yourself.
+I welcome students who want to take on new challenges and keep at them.
+
+Nam Tuan Ly
+{: .message-name}
+
+</div>
+
 We welcome motivated students and researchers who are interested in AI, data science,
 and their applications to tourism, education, and document analysis.
 If you are considering joining NamLab, please contact us by email in advance.

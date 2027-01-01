@@ -1,0 +1,25 @@
+---
+---
+
+// message to students (home page), same card look as the research themes
+.message {
+  margin: 30px 0;
+  padding: 25px 30px;
+  border-radius: var(--rounded);
+  background: var(--background);
+  box-shadow: var(--shadow);
+
+  h3 {
+    margin: 0 0 12px;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .message-name {
+    margin-top: 10px;
+    color: var(--dark-gray);
+    text-align: right;
+  }
+}
