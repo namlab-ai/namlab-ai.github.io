@@ -1,0 +1,83 @@
+.profile {
+  clear: both;
+  padding-top: 1px;
+  text-align: left;
+}
+.profile h2 {
+  margin: 60px 0 0;
+}
+.profile h3 {
+  margin: 40px 0 0;
+  padding-bottom: 5px;
+  border-bottom: solid 1px var(--light-gray);
+  font-size: var(--large);
+}
+.profile p.profile-more {
+  margin: 15px 0 0;
+  text-align: left;
+}
+
+.profile-row {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  column-gap: 30px;
+  padding: 12px 0;
+  border-bottom: solid 1px var(--light-gray);
+  line-height: var(--compact);
+}
+
+.profile-key {
+  color: var(--dark-gray);
+  font-variant-numeric: tabular-nums;
+}
+.profile-key strong {
+  color: var(--text);
+}
+
+.profile-note {
+  display: block;
+}
+
+.profile-title {
+  font-weight: var(--semi-bold);
+}
+
+.profile-detail,
+.profile-when {
+  color: var(--dark-gray);
+}
+
+.profile-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.profile-list li {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 30px;
+  margin: 0;
+  padding: 0;
+  line-height: var(--compact);
+}
+.profile-list li + li {
+  margin-top: 8px;
+}
+
+.profile-when {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 700px) {
+  .profile-row {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2px;
+  }
+  .profile-note {
+    display: inline;
+    margin-left: 0.6em;
+  }
+}
+
+/*# sourceMappingURL=profile.css.map */
