@@ -29,4 +29,23 @@ li ol {
   font-weight: var(--semi-bold);
 }
 
+.checklist {
+  padding-left: 0;
+  list-style: none;
+}
+.checklist li {
+  position: relative;
+  margin: 8px 0;
+  padding-left: 32px;
+  text-align: left;
+}
+.checklist li::before {
+  content: "\f14a";
+  position: absolute;
+  left: 2px;
+  color: var(--primary);
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
 /*# sourceMappingURL=list.css.map */
