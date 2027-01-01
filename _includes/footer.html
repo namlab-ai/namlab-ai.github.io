@@ -61,13 +61,10 @@
     {% endfor %}
   </div>
 
-  <div>
-    &copy; {{ site.time | date: "%Y" }}
-    {{ t.site_title | default: site.title }}
-    &nbsp; | &nbsp; Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
+  {% comment %} same line in English and Japanese {% endcomment %}
+  <div class="footer-copyright">
+    &copy;&nbsp;2026&nbsp;-&nbsp;{{ site.time | date: "%Y" }}
+    {{ site.title }}
   </div>
 
   <input
