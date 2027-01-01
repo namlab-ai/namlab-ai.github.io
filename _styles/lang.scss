@@ -92,47 +92,28 @@ header:not([data-big]) {
   font-size: 0.9em;
 }
 
-// Japanese text
-html:lang(ja) {
-  --title: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-  --heading: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-  --body: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-
-  body {
-    line-break: strict;
-  }
-
-  h1,
-  h2,
-  h3 {
-    word-break: auto-phrase;
-  }
-
-  .figure-caption {
-    font-style: normal;
-  }
-}
-
-// English text: same look as https://namtuanly.github.io/ (Roboto, 18px, line
-// height 1.55, bold headings). The logo keeps Barlow (--title).
+// Text style of both languages: same look as https://namtuanly.github.io/
+// (Roboto, 18px, bold headings, blue links). The logo keeps Barlow (--title).
 // :where() keeps these rules weaker than the styles of each component.
-html:lang(en) {
+html[lang] {
   --heading: "Roboto", "Helvetica Neue", Arial, sans-serif;
   --body: "Roboto", "Helvetica Neue", Arial, sans-serif;
   --bold: 700;
   --spacing: 1.55;
   --compact: 1.55;
+  --link: var(--primary);
 
   @media (max-width: 600px) {
     font-size: 16px;
   }
 }
 
-html:lang(en)[data-dark="false"] {
+html[lang][data-dark="false"] {
   --text: #24292f;
+  --link: #1967d2;
 }
 
-:where(html:lang(en)) {
+:where(html[lang]) {
   h1,
   h2,
   h3,
@@ -146,7 +127,6 @@ html:lang(en)[data-dark="false"] {
 
   h1 {
     font-size: 2rem;
-    letter-spacing: -0.01em;
     text-transform: none;
   }
 
@@ -167,6 +147,32 @@ html:lang(en)[data-dark="false"] {
     font-size: 1rem;
   }
 
+  main a {
+    color: var(--link);
+  }
+}
+
+main .button[data-style="bare"]:not(:hover) {
+  color: var(--link);
+}
+
+html[lang] header nav {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+html[lang] header[data-big] nav {
+  font-size: 20px;
+}
+
+// English text
+:where(html:lang(en)) {
+  h1 {
+    letter-spacing: -0.01em;
+  }
+
   // no stretched words in narrow columns
   @media (max-width: 600px) {
     main p,
@@ -176,13 +182,32 @@ html:lang(en)[data-dark="false"] {
   }
 }
 
-html:lang(en) header nav {
-  font-size: 18px;
-  font-weight: 500;
-  letter-spacing: 0;
-  text-transform: none;
-}
+// Japanese text: looser lines than English
+html:lang(ja) {
+  --title: "Barlow", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --heading: "Roboto", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --body: "Roboto", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --spacing: 1.8;
+  --compact: 1.65;
 
-html:lang(en) header[data-big] nav {
-  font-size: 20px;
+  body {
+    line-break: strict;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.4;
+    word-break: auto-phrase;
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 1.65rem;
+    }
+  }
+
+  .figure-caption {
+    font-style: normal;
+  }
 }
