@@ -1,0 +1,20 @@
+<div class="profile-rows">
+  {% for group in include.groups %}
+    {% assign place = group.place %}
+    {% if page.lang == "ja" %}{% assign place = group.ja_place | default: place %}{% endif %}
+    <div class="profile-row">
+      <div class="profile-key">{{ place }}</div>
+      <ul class="profile-list">
+        {% for item in group.items_list %}
+          {% assign name = item.name %}
+          {% assign date = item.date %}
+          {% if page.lang == "ja" %}
+            {% assign name = item.ja_name | default: name %}
+            {% assign date = item.ja_date | default: date %}
+          {% endif %}
+          <li><span>{{ name | markdownify | remove: "<p>" | remove: "</p>" }}</span>{% if date %}<span class="profile-when">{{ date }}</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endfor %}
+</div>
