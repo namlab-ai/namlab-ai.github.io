@@ -23,7 +23,7 @@ and apply them to real-world data, with a particular focus on tourism and educat
 %}
 {%
   include button.html
-  link="contact"
+  link="#join-us"
   text="Join us"
   icon="fa-solid fa-envelope"
 %}
