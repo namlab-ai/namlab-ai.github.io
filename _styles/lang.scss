@@ -192,6 +192,7 @@ html[lang] header[data-big] nav {
 @media (max-width: 380px) {
   html[lang] header[data-big] nav {
     font-size: 20px;
+    column-gap: 3px;
   }
 }
 
