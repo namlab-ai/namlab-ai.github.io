@@ -19,8 +19,8 @@
 %}
 {%
   include button.html
-  link="ja/contact/"
-  text="お問い合わせ"
+  link="ja/#join-us"
+  text="配属・進学を希望する方へ"
   icon="fa-solid fa-envelope"
 %}
 
