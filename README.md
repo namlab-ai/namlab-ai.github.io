@@ -5,6 +5,6 @@
 
   # namlab-ai's Website
 
-  Visit **[namlab-ai.github.io/namlab-website](https://namlab-ai.github.io/namlab-website)** 🚀
+  Visit **[namlab-ai.github.io](https://namlab-ai.github.io)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
