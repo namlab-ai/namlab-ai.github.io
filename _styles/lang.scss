@@ -201,6 +201,12 @@ html:lang(ja) {
     word-break: auto-phrase;
   }
 
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 1.65rem;
+    }
+  }
+
   .figure-caption {
     font-style: normal;
   }
