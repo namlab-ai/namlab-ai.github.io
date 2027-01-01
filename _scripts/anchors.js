@@ -30,7 +30,11 @@
     const target = document.getElementById(id);
 
     if (!target) return;
-    const offset = document.querySelector("header").clientHeight || 0;
+    // the big header on the home page scrolls away, so it covers nothing
+    const header = document.querySelector("header");
+    const covered = header.hasAttribute("data-big") ? 0 : header.clientHeight;
+    // small gap above a heading; sections have their own padding
+    const offset = covered + (target.matches("section") ? 0 : 20);
     window.scrollTo({
       top: target.getBoundingClientRect().top + window.scrollY - offset,
       behavior: "smooth",
