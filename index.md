@@ -127,7 +127,7 @@ He is a Guest Editor of *Humanities and Social Sciences Communications* (Springe
 
 AI is advancing quickly, but it is still people who decide which problems are worth solving.
 In our lab, you will work with real data from tourism, education, and documents, starting from finding the problem yourself.
-I welcome students who want to take on new challenges and keep at them.
+We welcome students who want to take on new challenges and keep at them.
 
 Nam Tuan Ly
 {: .message-name}
