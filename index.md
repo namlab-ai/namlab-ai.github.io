@@ -84,7 +84,7 @@ Previously, he was an Assistant Professor at Tokyo University of Agriculture and
 a postdoctoral researcher at the National Institute of Informatics (NII, 2021–2023),
 and a visiting researcher at Concordia University, Canada (2019).
 He received his Ph.D. from TUAT in 2021.
-He is a Guest Editor of *Humanities and Social Sciences Communications* (Springer Nature) and has been a Program Committee member of the International Conference on Artificial Intelligence in Education (AIED, CORE Rank A) since 2027.
+He is a Guest Editor of *Humanities and Social Sciences Communications* (Springer Nature) and serves as a Program Committee member for international conferences including NeurIPS, CVPR, and ECCV (CORE Rank A\*), and ICDAR and AIED (CORE Rank A).
 
 {%
   include button.html
