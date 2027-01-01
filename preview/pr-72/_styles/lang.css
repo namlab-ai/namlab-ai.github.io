@@ -144,10 +144,20 @@ html[lang] header[data-big] nav {
     font-size: 18px;
   }
 }
-@media (max-width: 600px) {
+@media (max-width: 860px) {
   html[lang] header[data-big] nav {
     font-size: 21px;
+    gap: 14px;
+  }
+}
+@media (max-width: 600px) {
+  html[lang] header[data-big] nav {
     gap: 10px;
+  }
+}
+@media (max-width: 380px) {
+  html[lang] header[data-big] nav {
+    font-size: 20px;
   }
 }
 :where(html:lang(en)) h1 {
