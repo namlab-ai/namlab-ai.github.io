@@ -1,0 +1,52 @@
+{% assign profile = site.data.profile %}
+{% assign ja = false %}
+{% if page.lang == "ja" %}{% assign ja = true %}{% endif %}
+
+<div class="profile">
+
+<h2 id="selected-publications">{% if ja %}主要論文{% else %}Selected Publications{% endif %}</h2>
+<div class="profile-rows">
+  {% for item in profile.publications %}
+    <div class="profile-row">
+      <div class="profile-key"><strong>{{ item.venue }}</strong>{% if item.note %}<span class="profile-note">{{ item.note }}</span>{% endif %}</div>
+      <div>
+        <a class="profile-title" href="{{ item.link }}">{{ item.title }}</a>
+        <div>{{ item.authors | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+        <div class="profile-detail">{{ item.source }}</div>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+<p class="profile-more">
+  {% if ja %}
+    全論文は<a href="{{ "ja/publications/" | relative_url }}">研究業績ページ</a>をご覧ください。
+  {% else %}
+    The full list is on the <a href="{{ "publications/" | relative_url }}">Publications page</a>.
+  {% endif %}
+</p>
+
+<h2 id="experience">{% if ja %}職歴{% else %}Experience{% endif %}</h2>
+{% include profile-rows.html items=profile.experience %}
+
+<h2 id="education">{% if ja %}学歴{% else %}Education{% endif %}</h2>
+{% include profile-rows.html items=profile.education %}
+
+<h2 id="grants">{% if ja %}研究費{% else %}Grants{% endif %}</h2>
+{% include profile-rows.html items=profile.grants %}
+
+<h2 id="awards">{% if ja %}受賞{% else %}Awards and Honors{% endif %}</h2>
+{% include profile-rows.html items=profile.awards %}
+
+<h3 id="scholarships">{% if ja %}奨学金{% else %}Scholarships{% endif %}</h3>
+{% include profile-rows.html items=profile.scholarships %}
+
+<h3 id="travel-grants">{% if ja %}渡航助成{% else %}Travel Grants{% endif %}</h3>
+{% include profile-rows.html items=profile.travel_grants %}
+
+<h2 id="teaching">{% if ja %}担当科目{% else %}Teaching{% endif %}</h2>
+{% include profile-lists.html groups=profile.teaching %}
+
+<h2 id="academic-services">{% if ja %}学術活動{% else %}Academic Services{% endif %}</h2>
+{% include profile-lists.html groups=profile.services %}
+
+</div>

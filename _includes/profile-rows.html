@@ -1,0 +1,19 @@
+<div class="profile-rows">
+  {% for item in include.items %}
+    {% assign date = item.date %}
+    {% assign title = item.title %}
+    {% assign detail = item.detail %}
+    {% if page.lang == "ja" %}
+      {% assign date = item.ja_date | default: date %}
+      {% assign title = item.ja_title | default: title %}
+      {% assign detail = item.ja_detail | default: detail %}
+    {% endif %}
+    <div class="profile-row">
+      <div class="profile-key">{{ date }}</div>
+      <div>
+        <div class="profile-title">{{ title }}</div>
+        {% if detail %}<div class="profile-detail">{{ detail | markdownify | remove: "<p>" | remove: "</p>" }}</div>{% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
