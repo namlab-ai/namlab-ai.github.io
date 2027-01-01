@@ -22,3 +22,13 @@ li {
     margin: 0;
   }
 }
+
+// funding list on the home page: medium title, quieter second line
+.funding li {
+  color: var(--dark-gray);
+}
+
+.funding strong {
+  color: var(--text);
+  font-weight: var(--semi-bold);
+}
