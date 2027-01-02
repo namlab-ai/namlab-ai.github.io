@@ -73,7 +73,9 @@
 {% endcapture %}
 
 {% capture col2 %}
-**リー トゥアン ナム（LY Tuan Nam）**。東京都立大学 准教授。コンコルディア大学（カナダ）客員研究員（2019年）を経て、2021年に東京農工大学にて博士（工学）を取得。その後、国立情報学研究所（NII）特任研究員（2021〜2023年）、東京農工大学 特任助教（2023〜2026年）を務め、2026年4月より現職。学術誌 *Humanities and Social Sciences Communications*（Springer Nature）のゲストエディター、およびNeurIPS、CVPR、ECCV（CORE Rank A\*）、ICDAR、AIED（CORE Rank A）などの国際会議のプログラム委員を務める。
+**リー トゥアン ナム（LY Tuan Nam）**は、東京都立大学 大学院都市環境科学研究科の准教授です。2021年に東京農工大学大学院で博士（工学）の学位を取得し、国立情報学研究所（NII）の特任研究員、東京農工大学の特任助教を経て、2026年4月に着任しました。博士後期課程在学中の2019年には、カナダのコンコルディア大学で客員研究員として研究に従事しました。
+
+専門は文書解析・認識とコンピュータビジョンで、観光や教育の分野への応用にも取り組んでいます。学術誌 *Humanities and Social Sciences Communications*（Springer Nature）のゲストエディターを務めるほか、NeurIPS、CVPR、ECCV（以上、CORE Rank A\*）、ICDAR、AIED（以上、CORE Rank A）などの国際会議でプログラム委員を務めています。
 
 {%
   include button.html
